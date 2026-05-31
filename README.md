@@ -58,7 +58,7 @@ An AI-powered resume analysis tool built with **Streamlit**, **spaCy**, **Senten
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/your-username/resume-analyzer.git
+git clone https://github.com/shahzaibali-edu/resume-analyzer.git
 cd resume-analyzer
 ```
 
