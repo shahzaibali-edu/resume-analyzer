@@ -1,0 +1,23 @@
+# ── PyTorch (CPU-only) ────────────────────────────────────────────────────────
+# This index ensures pip downloads the lightweight CPU wheel (~200 MB)
+# instead of the full CUDA build (~2 GB+). Remove if you have a GPU.
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch
+
+# ── Core NLP / ML ─────────────────────────────────────────────────────────────
+sentence-transformers
+spacy>=3.0.0
+scikit-learn
+numpy
+transformers>=4.44.0
+huggingface_hub
+
+# ── PDF Parsing ────────────────────────────────────────────────────────────────
+pdfplumber
+
+# ── App ───────────────────────────────────────────────────────────────────────
+streamlit
+pandas
+
+# ── Post-install steps (run manually after pip install) ───────────────────────
+# python -m spacy download en_core_web_lg

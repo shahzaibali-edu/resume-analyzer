@@ -1,0 +1,62 @@
+# ── Python ─────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+
+# ── Virtual Environment ─────────────────────────────────────────────────────
+venv/
+env/
+.env/
+.venv/
+
+# ── Environment Variables ───────────────────────────────────────────────────
+.env
+*.env
+
+# ── Distribution / Build ────────────────────────────────────────────────────
+build/
+dist/
+*.egg-info/
+*.egg
+
+# ── PyTorch / ML Model Weights ──────────────────────────────────────────────
+# Weights are hosted on HuggingFace Hub — not stored in this repo.
+# https://huggingface.co/shahzaibali-24/resume-quantization-model
+quantification_model/
+
+# ── Jupyter Notebooks ───────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb
+
+# ── Large Data Files ────────────────────────────────────────────────────────
+*.csv.gz
+Resume.csv
+JobsDatasetProcessed.csv
+Technology Skills.xlsx
+
+# ── Dev-only Training Data ───────────────────────────────────────────────────
+# bullets.csv is a large intermediate dataset used to build skills.csv.
+# skills.csv (the final output) IS committed and tracked.
+bullets.csv
+
+# ── OS Generated ────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── IDEs ────────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ── Streamlit ───────────────────────────────────────────────────────────────
+# .streamlit/ is intentionally NOT ignored — config.toml should be committed.
+
+# ── Logs & Temp ─────────────────────────────────────────────────────────────
+*.log
+*.tmp
+*.bak
